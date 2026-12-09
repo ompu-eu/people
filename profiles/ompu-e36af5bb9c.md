@@ -1,6 +1,6 @@
 ---
-ompu_id: ompu-e36af5bb9c
-display_name: "Ден"
+ompu_id: ompu-e36af5bb95
+display_name: 
 ---
 
 ## About
