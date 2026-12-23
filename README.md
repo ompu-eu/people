@@ -17,9 +17,9 @@ internal logs, school details or other personal information about children.
 
 Den's page: https://ompu.eu/ompu-e36af5bb9c
 
-Anna's page: https://ompu.eu/ompu-ccc7b4d6d6
+Lianna's page: https://ompu.eu/ompu-ccc7b4d6d6
 
-Anna's file is filled in together with Den. Letters from her page go to Den.
+Lianna's file is filled in together with Den. Letters from her page go to Den.
 
 ## Format
 
